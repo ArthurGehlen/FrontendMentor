@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "WorkSans";
+  src: url(assets/fonts/static/WorkSans-Regular.ttf);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "WorkSans";
+  src: url(assets/fonts/static/WorkSans-SemiBold.ttf);
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "WorkSans";
+  src: url(assets/fonts/static/WorkSans-Bold.ttf);
+  font-weight: 700;
+}
